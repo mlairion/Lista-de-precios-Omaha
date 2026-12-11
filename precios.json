@@ -1,5 +1,5 @@
 {
-      "fecha_actualizacion": "02/12/2026",
+      "fecha_actualizacion": "11/12/2026",
       "productos": [
             {
                   "id": "ME-24",
@@ -3276,6 +3276,32 @@
                   "iva": "21%",
                   "bulto": "5 u",
                   "img": "imgs/TPK-650.jpg"
+            },
+            {
+                  "id": "AA-92000",
+                  "cod_prod": "145.AA-92000",
+                  "cat": "Herramientas Eléctricas",
+                  "nombre": "AMOLADORA ANGULAR",
+                  "desc": "2000W | 230 mm",
+                  "precio": 136440.0,
+                  "pvp": 0.0,
+                  "premium": 0.0,
+                  "iva": "21%",
+                  "bulto": "4 u",
+                  "img": "imgs/AA-92000.jpg"
+            },
+            {
+                  "id": "AA-7200",
+                  "cod_prod": "145.AAS-7200",
+                  "cat": "Herramientas Eléctricas",
+                  "nombre": "AMOLADORA ANGULAR",
+                  "desc": "2000W | 180 mm",
+                  "precio": 128860.0,
+                  "pvp": 0.0,
+                  "premium": 0.0,
+                  "iva": "21%",
+                  "bulto": "4 u",
+                  "img": "imgs/AA-7200.jpg"
             },
             {
                   "id": "8416",
